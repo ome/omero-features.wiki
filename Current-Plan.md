@@ -12,7 +12,7 @@ As far as user's are concerned features will appear to be stored as 2D tables in
 +-----------+-----------------+-----------------+---+
 
 
-\[FeatureSetMap-1]:
+ [FeatureSetMap-1]:
 {
   FeatureSet: OME-FeatureSet ABC
   FeatureSetParent: OME-FeatureSet
@@ -21,7 +21,7 @@ As far as user's are concerned features will appear to be stored as 2D tables in
   Parameter-b: 'abgh'
   ...
 }
-[SampleMap-1\]:
+ [SampleMap-1\]:
 {
   ImageID-1: 123
   ImageID-2: 456
