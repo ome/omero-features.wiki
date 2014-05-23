@@ -1,8 +1,6 @@
-This is an outline of the public API
+# User facing API
 
-## User facing API
-
-As far as user's are concerned features will appear to be stored as 2D tables in which each cell contains a fixed-length array, and rows and columns each have a map of key-value pairs storing the metadata.
+As far as users are concerned features will appear to be stored as 2D tables in which each cell contains a fixed-length array, and rows and columns each have a map of key-value pairs storing the metadata.
 
 ```
 +---------------+-------------------+-------------------+---+
