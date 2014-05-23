@@ -30,7 +30,7 @@ As far as users are concerned features will appear to be stored as 2D tables in 
 ```
 Features will be retrieved by providing maps of column and row key-value pairs which will be matched against the stored features.
 
-Storing features would require passing two maps, one to describe the sample and one to describe the FeatureSet, along wit the actual feature values. To make querying easier some "well-known" keys will need to be defined, which either must be provided when storing features, or should only be used for a well-defined purpose.
+Storing features will require passing two maps, one to describe the sample and one to describe the FeatureSet, along with the actual feature values. To make querying easier some "well-known" keys will need to be defined, which either must be provided when storing features, or should only be used for a well-defined purpose.
 
 
 
