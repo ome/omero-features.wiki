@@ -1,3 +1,3 @@
 [Open Microscopy Environment](http://www.openmicroscopy.org/)
 
-[[API-Outline]]
+[[API Outline]]
