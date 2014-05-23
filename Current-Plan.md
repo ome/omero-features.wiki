@@ -11,9 +11,7 @@ As far as user's are concerned features will appear to be stored as 2D tables in
 |           |                 |                 |   |
 +-----------+-----------------+-----------------+---+
 
-```
 
-```
 [FeatureSetMap-1]:
 {
   FeatureSet: OME-FeatureSet ABC
