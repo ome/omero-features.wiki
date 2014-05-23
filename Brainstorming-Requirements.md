@@ -1,4 +1,4 @@
-A couple of Google Hangouts in late 2014 ([2013-10-30](https://www.openmicroscopy.org/site/community/minutes/minigroup/omero-features-meetings/2013-10-30-omero-features-google-hangout), [2013-11-06](https://www.openmicroscopy.org/site/community/minutes/minigroup/omero-features-meetings/2013-11-06-omero-features-google-hangout)) led to the following initial ideas.
+A couple of Google Hangouts in late 2013 ([2013-10-30](https://www.openmicroscopy.org/site/community/minutes/minigroup/omero-features-meetings/2013-10-30-omero-features-google-hangout), [2013-11-06](https://www.openmicroscopy.org/site/community/minutes/minigroup/omero-features-meetings/2013-11-06-omero-features-google-hangout)) led to the following initial ideas.
 
 Scope
 * Feature storage
