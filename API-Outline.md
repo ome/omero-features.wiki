@@ -30,6 +30,10 @@ As far as users are concerned features will appear to be stored as 2D tables in 
 ```
 Features will be retrieved by providing maps of column and row key-value pairs which will be matched against the stored features.
 
+Storing features would require passing two maps, one to describe the sample and one to describe the FeatureSet, along wit the actual feature values. To make querying easier some "well-known" keys will need to be defined, which either must be provided when storing features, or should only be used for a well-defined purpose.
+
+
+
 ## Implementation practicalities
 
 The actual implementation of this API in OMERO is still being investigated. The main issue is that the storing and querying of metadata has very different requirements to the storage and retrieval of feature arrays. Posts on the ome-development email list suggest this is a common problem which remains unsolved, with many users deciding to use two separate storage mechanisms, effectively requiring a join between two databases. See for example:
