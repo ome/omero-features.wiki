@@ -28,7 +28,7 @@ Protocols and reproducibility. What analysis protocol information should be stor
 * Transformations of features, such as PCA
 * Link to data
 * What level of reproducibility?
-
+* What about non-metadata attachments, e.g. classification results?
 
 * Import of features previously calculated outside this framework
 
@@ -58,8 +58,22 @@ Possible starting point for retrieval
 Future
 * Registry of feature sets
 
+## Implementation practicalities
+
 Potential storage mechanisms
 * Postgres
 * HDF5 table
 * Numpy matrix
 * SciDB (R)
+
+Storage structure
+* How should storage be structured to maximise I/O?
+* Can Featuresets/tables be related to each other?
+* How should relationships be described?
+* Multiple versions of features
+* Separate storage of features values from metadata
+
+Usability
+* If a user's query has multiple matches, do we return the latest result or everything?
+* If we go with key-value pairs for metadata storage, do we limit the keys/types?
+
