@@ -1,12 +1,5 @@
 There are several projects which have attempted to define standards for tabular information exchange. Some of these may be useful in defining the OMERO.features API, or potentially form a backend storage mechanism.
 
-## NetCDF
-> [NetCDF is a set of software libraries and self-describing, machine-independent data formats that support the creation, access, and sharing of array-oriented scientific data.](http://www.unidata.ucar.edu/software/netcdf/)
-
-* Variables: a multi-dimensional array, has a name, type and shape
-* Attributes: has a name, type, length and value (can be an array); can be global (per dataset) or per variable
-* Supports user-defined types including compound types
-
 ## Dat
 > [dat is an open source tool that enables the sharing of large datasets, the goal being a collaboration flow similar to what git offers for source code.](http://dat-data.com/)
 
@@ -16,5 +9,23 @@ There are several projects which have attempted to define standards for tabular 
 * Manages data sychronisation and collaborative modifications to data
 * Aims to supports billions of rows and real-time access
 
+Some of the GitHub issues look really relevant, such as [common data structure for tabular data](https://github.com/maxogden/dat/issues/16)
 
+## Data
+> [data - package manager for datasets](https://github.com/jbenet/data/)
+
+Contains some interesting ideas, could be relevant for sharing data across multiple OMERO servers.
+
+## OPeNDAP
+> [OPeNDAP provides software which makes local data accessible to remote locations regardless of local storage format](http://opendap.org/)
+
+* [Quick start guide](http://docs.opendap.org/index.php/QuickStart)
+* [The Data Access Protocol — DAP 2.0 (pdf)](http://www.opendap.org/pdf/ESE-RFC-004v1.1.pdf)
+
+## NetCDF
+> [NetCDF is a set of software libraries and self-describing, machine-independent data formats that support the creation, access, and sharing of array-oriented scientific data.](http://www.unidata.ucar.edu/software/netcdf/)
+
+* Variables: a multi-dimensional array, has a name, type and shape
+* Attributes: has a name, type, length and value (can be an array); can be global (per dataset) or per variable
+* Supports user-defined types including compound types
 
