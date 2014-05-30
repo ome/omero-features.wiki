@@ -29,3 +29,11 @@ Contains some interesting ideas, could be relevant for sharing data across multi
 * Attributes: has a name, type, length and value (can be an array); can be global (per dataset) or per variable
 * Supports user-defined types including compound types
 
+## data.okfn
+> [We're creating lightweight standards and tooling to make it effortless to share and get data](http://data.okfn.org/)
+
+An Open Knowledge Foundation project to publish useful datasets in easy to use formats, and attempting to define [simple interchange formats](http://data.okfn.org/doc/data-package)
+
+* [Data Packages](http://dataprotocols.org/data-packages/)
+* [Tabular data Packages](http://data.okfn.org/doc/tabular-data-package)
+* For example each dataset could consist of a JSON file describing the dataset, a CSV file containing the data, and a JSON file to provide additional metadata for each CSV column
