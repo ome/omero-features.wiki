@@ -39,3 +39,10 @@ An Open Knowledge Foundation project to publish useful datasets in easy to use f
 * For example each dataset could consist of a JSON file describing the dataset, a CSV file containing the data, and a JSON file to provide additional metadata for each CSV column
 
 [Key ideas](http://blog.okfn.org/2013/04/24/frictionless-data-making-it-radically-easier-to-get-stuff-done-with-data/) include keeping the format simple so that everyone can use it without rewriting their tools.
+
+## Resource Description Framework
+> [RDF is a standard model for data interchange on the Web](http://www.w3.org/RDF/)
+
+Defines the structure of data based on triplets, Subject - Predicate - Object.
+* http://en.wikipedia.org/wiki/Resource_Description_Framework
+* http://stackoverflow.com/questions/1740341/what-is-the-difference-between-rdf-and-owl
