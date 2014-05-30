@@ -37,3 +37,5 @@ An Open Knowledge Foundation project to publish useful datasets in easy to use f
 * [Data Packages](http://dataprotocols.org/data-packages/)
 * [Tabular data Packages](http://data.okfn.org/doc/tabular-data-package)
 * For example each dataset could consist of a JSON file describing the dataset, a CSV file containing the data, and a JSON file to provide additional metadata for each CSV column
+
+[Key ideas](http://blog.okfn.org/2013/04/24/frictionless-data-making-it-radically-easier-to-get-stuff-done-with-data/) include keeping the format simple so that everyone can use it without rewriting their tools.
