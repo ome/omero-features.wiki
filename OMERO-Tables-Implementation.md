@@ -23,7 +23,7 @@ Extra metadata columns not stored in table:
   * Metadata columns described by TableMetadata
   * DoubleArrayColumn of size FeatureSize
   * Require support for other feature types too, e.g. characters (DNA bases), strings, etc
-  * Potentially multiple DoubleArrayColumns corresponding to feature-subsets
+  * Potentially multiple columns corresponding to feature-subsets
 3. Create a MapAnnotation on the table containing the feature-set metadata
 
 ### Function store(dict: SampleMap, list: TableColumns, Double[]: Values):
