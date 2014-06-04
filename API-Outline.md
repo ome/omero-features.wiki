@@ -41,4 +41,6 @@ The actual implementation of this API in OMERO is still being investigated. The 
 * [RDF](http://lists.openmicroscopy.org.uk/pipermail/ome-devel/2014-May/002767.html) and [follow-up](http://lists.openmicroscopy.org.uk/pipermail/ome-devel/2014-May/002768.html)
 * [Neo4J](http://lists.openmicroscopy.org.uk/pipermail/ome-devel/2014-May/002769.html)
 
-See also [[OMERO Metadata Storage]] for ideas on implementing this in OMERO.
+See also:
+* [[OMERO Metadata Storage]] for ideas on implementing this in OMERO.
+* [[OMERO Tables Implementation]] for a possible implementation using OMERO.tables.
