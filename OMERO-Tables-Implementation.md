@@ -1,17 +1,17 @@
 Can OMERO.tables be used as a backend with this API, albeit a limited or inefficient one? Example:
 
+Create a table with columns:
+* LongColumn ImageID
+* LongColumn Channel
+* DoubleArrayColumn[130] Values
+
 SampleMap:
 * ImageID: long:1
 * Channel: long:2
 * Feature-size: long:130
 * Other-key-1: string:fsdfaf
 
-Create a table with columns:
-* LongColumn ImageID
-* LongColumn Channel
-* DoubleArrayColumn[130] Values
-
-Extra metadata columns not store in table:
+Extra metadata columns not stored in table:
 * Other-key-1: string:fsdfaf
 
 Function newFeatureset(dict: TableMetadata, Long: FeatureSize, dict: FeatureDict):
