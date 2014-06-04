@@ -11,13 +11,17 @@ Create a table with columns:
 * LongColumn Channel
 * DoubleArrayColumn[130] Values
 
-Function newFeatureset(dict: TableMetadata, Long: FeatureSize):
+Extra metadata columns not store in table:
+* Other-key-1: string:fsdfaf
+
+Function newFeatureset(dict: TableMetadata, Long: FeatureSize, dict: FeatureDict):
 
 1. Create a new HDF5 table
 2. Create columns
   * Metadata columns described by TableMetadata
   * DoubleArrayColumn of size FeatureSize
   * Potentially multiple DoubleArrayColumns corresponding to feature-subsets
+3. Create a MapAnnotation on the table containing the feature-set metadata
 
 Function store(dict: SampleMap, list: TableColumns, Double[]: Values):
 
