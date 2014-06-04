@@ -22,6 +22,13 @@ Function newFeatureset(dict: TableMetadata, Long: FeatureSize):
 Function store(dict: SampleMap, list: TableColumns, Double[]: Values):
 
 1. Find a HDF5 file whose metadata columns correspond to TableColumns
-2. Create MapAnnotation from SampleMap. Note that SampleMap must include all columns in TableColumns, but may contain extra information that is only stored in the OMERO MapAnnotation, not the HDF5 table
-3. Add a row to the HDF5 table with metadata and Values
+2. Add a row to the HDF5 table with metadata and Values
+3. Create MapAnnotation from SampleMap, record offset of inserted row
+  * SampleMap must include all columns in TableColumns, but may contain extra information that is only stored in the OMERO MapAnnotation, not the HDF5 table
+  * Add two additional fields giving the HDF5 table and an offset to the MapAnnotation. Alternatively the file could be linked using an OriginalFileAnnotation.
 
+Function fetch(dict: QueryMap):
+
+1. Query all OMERO MapAnnotations by matching the keys-values described in QueryMap
+2. For each match lookup the HDF5 file and retrieve the row by offset
+3. Return the double-array(s) and metadata columns
