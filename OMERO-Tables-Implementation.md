@@ -20,6 +20,7 @@ Function newFeatureset(dict: TableMetadata, Long: FeatureSize, dict: FeatureDict
 2. Create columns
   * Metadata columns described by TableMetadata
   * DoubleArrayColumn of size FeatureSize
+  * Require support for other feature types too, e.g. characters (DNA bases), strings, etc
   * Potentially multiple DoubleArrayColumns corresponding to feature-subsets
 3. Create a MapAnnotation on the table containing the feature-set metadata
 
@@ -36,3 +37,5 @@ Function fetch(dict: QueryMap):
 1. Query all OMERO MapAnnotations by matching the keys-values described in QueryMap
 2. For each match lookup the HDF5 file and retrieve the row by offset
 3. Return the double-array(s) and metadata columns
+
+Alternatively just ignore all Metadata columns, tables only stores features.
