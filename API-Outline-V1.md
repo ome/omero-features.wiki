@@ -10,9 +10,9 @@ Initial design:
 
 Methods:
 
-* create (featureset-name, [feature-names]) : Create a new feature store (corresponding to an OMERO.table)
-* store (featureset-name, image-id, roi-id, values) : Store a row of features identified by Image ID and/or ROI ID, links the table to the image/ROI with a FileAnnotation
-* fetch_by_image (featureset-name, image-id) -> values : Retrieve a single row of features by Image ID
-* fetch_by_roi (featureset-name, roi-id) -> values : Retrieve a single row of features by ROI ID
-* fetch_all (featureset-name, image-id) -> [values] : Retrieve all rows of features by Image ID (i.e. corresponding to multiple ROIs)
-* filter (featureset-name, conditions) -> [(image-id, roi-id)] : Retrieve all row indicies (or maybe the contents of each row) where the features fulfill the criteria in conditions.
+* `create (featureset-name, [feature-names])` : Create a new feature store (corresponding to an OMERO.table)
+* `store (featureset-name, image-id, roi-id, values)` : Store a row of features identified by Image ID and/or ROI ID, links the table to the image/ROI with a FileAnnotation
+* `fetch_by_image (featureset-name, image-id) -> values` : Retrieve a single row of features by Image ID
+* `fetch_by_roi (featureset-name, roi-id) -> values` : Retrieve a single row of features by ROI ID
+* `fetch_all (featureset-name, image-id) -> [values]` : Retrieve all rows of features by Image ID (i.e. corresponding to multiple ROIs)
+* `filter (featureset-name, conditions) -> [(image-id, roi-id)]` : Retrieve all row indicies (or maybe the contents of each row) where the features fulfill the criteria in conditions.
