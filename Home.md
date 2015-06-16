@@ -10,3 +10,5 @@ A key requirement of OMERO.features is to support interoperability between OMERO
 - [[API Outline]] are the design notes on the long-term plan for OMERO.features.
 - [[Related Projects]] is an incomplete list of related or useful projects, feel free to contribute to this page
 
+## IDR work
+- [[IDR use cases]]
