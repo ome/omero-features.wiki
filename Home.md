@@ -12,3 +12,4 @@ A key requirement of OMERO.features is to support interoperability between OMERO
 
 ## IDR work
 - [[IDR use cases]]
+- [[IDR-WND-CHARM]]
