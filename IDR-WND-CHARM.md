@@ -53,9 +53,9 @@ Machine learning analysis:
 
 
 ## General considerations:
-* GitHub repo: New OMERO.features branch
+* GitHub repo: New OMERO.features branch: https://github.com/ome/omero-features/tree/idr-wnd-charm
 * ROIs? In future
-* Feature access: Initially all access via OMERO API, people wanting bulk features will have to run an export scripts pulling the required information out via the API
+* Feature access: Initially all access via OMERO API, people wanting bulk features will have to run an export script pulling the required information out via the API
 
 
 Next meeting: 28 Jan 2016 1530GMT/1030EST
